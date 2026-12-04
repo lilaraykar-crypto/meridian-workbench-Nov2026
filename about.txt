@@ -1,0 +1,7 @@
+files in src 
+	loader.py read cases and notes.json and hand back python data.
+	rules.py the decision: is this case closed and how many days overdue is it
+	results.py combine a case, its note and the rule outcome into over evidence-backed result
+	pipeline.py ru  the steps in order:load,decide,save,report. this is our main()
+	__main__.py A tiny file that makes python -m meridian_workbench work.
+
